@@ -1,0 +1,81 @@
+# Real Estate Price Prediction & Model Comparison System
+
+## 📌 Project Overview
+The Real Estate Price Prediction & Model Comparison System is a machine learning–based project designed to predict house prices using regression techniques.
+
+The project focuses on comparing multiple machine learning models and selecting the best-performing model based on evaluation metrics.
+
+This project demonstrates practical machine learning concepts such as data preprocessing, feature scaling, model training, evaluation, comparison, and prediction.
+
+---
+
+## 🎯 Features
+- Uses real-world housing dataset  
+- Data preprocessing and feature selection  
+- Feature scaling using StandardScaler  
+- Multiple machine learning models:
+  - Linear Regression  
+  - Decision Tree Regressor  
+  - Random Forest Regressor  
+- Model evaluation using:
+  - R² Score  
+  - Mean Absolute Error (MAE)  
+- Model comparison and best model selection  
+- Visualization of model performance  
+- User input–based house price prediction  
+---
+
+## ▶️ How to Run the Project
+1. Install **Python 3.x** on your system  
+2. Install required libraries:
+   ```bash
+   pip install numpy pandas matplotlib scikit-learn
+3. Open the project folder in Visual Studio Code
+
+4. Open the notebook file:
+
+real_estate_price_prediction.ipynb
+
+
+5. Select Python 3.x kernel
+
+6. Run each cell sequentially using Shift + Enter
+
+7. View model evaluation results and predictions in the output cells
+---
+
+## 📊 Model Evaluation
+
+The models were evaluated using R² Score and Mean Absolute Error (MAE).
+
+| Model | Performance |
+|-------|------------|
+| Linear Regression | Moderate accuracy |
+| Decision Tree | Better performance |
+| Random Forest | Best performance |
+
+---
+
+## 🧠 Learning Outcomes
+- Understanding regression-based machine learning problems  
+- Hands-on experience with multiple ML models  
+- Model evaluation and comparison techniques  
+- Feature scaling and preprocessing  
+- End-to-end machine learning workflow  
+- Data visualization using Matplotlib  
+
+---
+
+## 👩‍💻 Author
+**Bandla Adarshini**  
+B.Tech – Artificial Intelligence & Machine Learning  
+
+---
+
+## 📌 Note
+This project is developed for academic and learning purposes.
+
+It can be further enhanced by:
+- Hyperparameter tuning  
+- Using additional datasets  
+- Deploying the model as a web application  
